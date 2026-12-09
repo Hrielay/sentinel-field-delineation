@@ -1,0 +1,32 @@
+{
+  "region_bounds_wgs84": {
+    "left": 38.236348,
+    "bottom": 53.297451,
+    "right": 38.947272,
+    "top": 53.637795
+  },
+  "crs": "EPSG:4326",
+  "total_fields_count": 2902,
+  "total_arable_area_ha": 94029.03,
+  "mean_field_area_ha": 32.4,
+  "median_field_area_ha": 25.26,
+  "vegetation_fields_count": 2468,
+  "bare_soil_fields_count": 434,
+  "mean_class_purity": 0.9715,
+  "models_comparison": {
+    "baseline_s2_only": {
+      "fields_count": 2728,
+      "mean_area_ha": 34.51,
+      "boundary_recall": 0.6186,
+      "intra_ndvi_std": 0.0476,
+      "purity": 0.9708
+    },
+    "improved_s2_s1_texture": {
+      "fields_count": 2902,
+      "mean_area_ha": 32.44,
+      "boundary_recall": 0.6204,
+      "intra_ndvi_std": 0.0475,
+      "purity": 0.9715
+    }
+  }
+}

@@ -1,0 +1,14 @@
+# Тяжелые данные, растры и векторы
+*.csv
+*.tiff
+*.tif
+*.npy
+*.gpkg
+*.geojson
+*.qgz
+*.qgz~
+
+# Служебные файлы Python и редактора
+__pycache__/
+*.py[cod]
+.vscode/
